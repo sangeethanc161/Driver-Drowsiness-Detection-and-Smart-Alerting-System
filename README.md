@@ -28,4 +28,4 @@ This project detects driver drowsiness using computer vision and alerts the driv
 (See uploaded images)
 
 ## 👩‍💻 Author
-Your Name
+Sangeetha N C
